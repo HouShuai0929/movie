@@ -1,0 +1,155 @@
+.info-box {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    display: flex;
+    gap: 20px;
+}
+
+.poster-col {
+    flex-shrink: 0;
+    width: 280px;
+}
+
+.poster-col img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.info-col {
+    flex: 1;
+}
+
+.info-col .title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.info-col .info-row {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #666;
+}
+
+.info-col .info-row span.label {
+    color: #999;
+    margin-right: 5px;
+}
+
+.info-col .info-row a {
+    color: #ff385c;
+    text-decoration: none;
+}
+
+.info-col .desc {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.7;
+}
+
+.player-box {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 0;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.player-fullwidth {
+    background-color: #fff;
+    margin-bottom: 20px;
+}
+
+.player-fullwidth video {
+    max-width: 1200px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #222;
+    display: block;
+    margin: 0 auto;
+}
+
+.select-box {
+    padding: 15px 20px;
+}
+
+.line-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.line-row .label {
+    font-size: 12px;
+    color: #666;
+    width: 60px;
+}
+
+.line-tags {
+    display: flex;
+    gap: 8px;
+}
+
+.tag {
+    font-size: 12px;
+    padding: 4px 12px;
+    background-color: #666;
+    color: #fff;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tag:hover {
+    background-color: #ff385c;
+}
+
+.tag.active {
+    background-color: #ff385c;
+}
+
+.tag.gray {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.tag.gray:hover {
+    background-color: #ff385c;
+    color: #fff;
+}
+
+.tag.gray.active {
+    background-color: #ff385c;
+    color: #fff;
+}
+
+.like-box {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.like-box .title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #ff385c;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .info-box {
+        flex-direction: column;
+    }
+
+    .poster-col {
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+}
